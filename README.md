@@ -196,4 +196,4 @@ matchPrefix('poll:');          // customId.startsWith('poll:')
 
 ## Лицензия
 
-MIT (см. `package.json`).
+MIT — текст в файле [`LICENSE`](LICENSE); поле `license` в `package.json` совпадает.
